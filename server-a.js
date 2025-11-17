@@ -94,7 +94,7 @@ app.all("/tunnel/:id/*splat", async (req, res) => {
     const resp = await rpc(t.ws, {
       type: "http_proxy",
       method: req.method,
-      path: `/${pathRemainder}`,
+      path: pathRemainder,
       headers,
       bodyBase64
     }, /* timeoutMs */ 30000);

@@ -18,8 +18,12 @@ env A_WS_URL="ws://127.0.0.1:3500/ws" TUNNEL_ID="demo-tunnel" TARGET_URL="http:/
 
 # terminal 3
 curl -i -X GET http://127.0.0.1:3500/tunnel/demo-tunnel/index.html
+
+# or browser
+http://127.0.0.1:3500/tunnel/demo-tunnel/index.html
 ```
 
 # Known issues
 
-- Charmonator gets confused loading its resources and gets 404 on its required scripts, effectively blocking dynamic content.
+- This is a POC
+- mime package is old
